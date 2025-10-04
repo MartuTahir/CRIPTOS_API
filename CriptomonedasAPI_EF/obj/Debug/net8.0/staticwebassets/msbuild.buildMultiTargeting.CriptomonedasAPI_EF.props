@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\CriptomonedasAPI_EF.props" />
+</Project>

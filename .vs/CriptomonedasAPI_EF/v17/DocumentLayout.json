@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|c:\\users\\marti\\desktop\\programacion ii\\criptomonedasapi_ef\\criptomonedasapi_ef\\repositories\\criptorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|solutionrelative:criptomonedasapi_ef\\repositories\\criptorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|c:\\users\\marti\\desktop\\programacion ii\\criptomonedasapi_ef\\criptomonedasapi_ef\\controllers\\criptoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|solutionrelative:criptomonedasapi_ef\\controllers\\criptoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|c:\\users\\marti\\desktop\\programacion ii\\criptomonedasapi_ef\\criptomonedasapi_ef\\services\\criptoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|solutionrelative:criptomonedasapi_ef\\services\\criptoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|c:\\users\\marti\\desktop\\programacion ii\\criptomonedasapi_ef\\criptomonedasapi_ef\\models\\criptodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|solutionrelative:criptomonedasapi_ef\\models\\criptodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|c:\\users\\marti\\desktop\\programacion ii\\criptomonedasapi_ef\\criptomonedasapi_ef\\services\\icriptoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|solutionrelative:criptomonedasapi_ef\\services\\icriptoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|c:\\users\\marti\\desktop\\programacion ii\\criptomonedasapi_ef\\criptomonedasapi_ef\\repositories\\icriptorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|solutionrelative:criptomonedasapi_ef\\repositories\\icriptorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|c:\\users\\marti\\desktop\\programacion ii\\criptomonedasapi_ef\\criptomonedasapi_ef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{772C5988-3E56-43F1-8658-FB69A646D7C7}|CriptomonedasAPI_EF\\CriptomonedasAPI_EF.csproj|solutionrelative:criptomonedasapi_ef\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICriptoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Repositories\\ICriptoRepository.cs",
+              "RelativeDocumentMoniker": "CriptomonedasAPI_EF\\Repositories\\ICriptoRepository.cs",
+              "ToolTip": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Repositories\\ICriptoRepository.cs",
+              "RelativeToolTip": "CriptomonedasAPI_EF\\Repositories\\ICriptoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:56:28.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CriptoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Repositories\\CriptoRepository.cs",
+              "RelativeDocumentMoniker": "CriptomonedasAPI_EF\\Repositories\\CriptoRepository.cs",
+              "ToolTip": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Repositories\\CriptoRepository.cs",
+              "RelativeToolTip": "CriptomonedasAPI_EF\\Repositories\\CriptoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:02:40.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CriptosController.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Controllers\\CriptosController.cs",
+              "RelativeDocumentMoniker": "CriptomonedasAPI_EF\\Controllers\\CriptosController.cs",
+              "ToolTip": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Controllers\\CriptosController.cs",
+              "RelativeToolTip": "CriptomonedasAPI_EF\\Controllers\\CriptosController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswGYAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:26:56.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CriptoService.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Services\\CriptoService.cs",
+              "RelativeDocumentMoniker": "CriptomonedasAPI_EF\\Services\\CriptoService.cs",
+              "ToolTip": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Services\\CriptoService.cs",
+              "RelativeToolTip": "CriptomonedasAPI_EF\\Services\\CriptoService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:23:06.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICriptoService.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Services\\ICriptoService.cs",
+              "RelativeDocumentMoniker": "CriptomonedasAPI_EF\\Services\\ICriptoService.cs",
+              "ToolTip": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Services\\ICriptoService.cs",
+              "RelativeToolTip": "CriptomonedasAPI_EF\\Services\\ICriptoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:22:26.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CriptoDto.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Models\\CriptoDto.cs",
+              "RelativeDocumentMoniker": "CriptomonedasAPI_EF\\Models\\CriptoDto.cs",
+              "ToolTip": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Models\\CriptoDto.cs",
+              "RelativeToolTip": "CriptomonedasAPI_EF\\Models\\CriptoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T19:36:48.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Program.cs",
+              "RelativeDocumentMoniker": "CriptomonedasAPI_EF\\Program.cs",
+              "ToolTip": "C:\\Users\\marti\\Desktop\\PROGRAMACION II\\CriptomonedasAPI_EF\\CriptomonedasAPI_EF\\Program.cs",
+              "RelativeToolTip": "CriptomonedasAPI_EF\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T17:57:26.282Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
